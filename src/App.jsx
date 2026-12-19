@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react'
 import './App.css'
 import axios from 'axios'
-import { tr } from 'framer-motion/client'
 
 function App(){
   const [students, setStudents] = useState([])
